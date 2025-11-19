@@ -4,9 +4,8 @@ import axios from 'axios'
 import './style.scss'
 
 async function  getRandomCallUrl () {
-  const apikey = 'live_AwT49tSy8R03R4C0vqf7cbCDvsVhcCNhfZeB2Q7hbEr3eOyPe71baR8kLSzS2qV3'
-  const response = await axios.get('https://api.thecatapi.com/v1/images/search?api_key=YOUR_API_KEY' + apikey) 
-  return response.data[0].url;
+  const response = await axios.get('https://api.waifu.pics/sfw/waifu')
+  return response.data.url
 }
 
 function App() {
