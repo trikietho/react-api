@@ -1,0 +1,19 @@
+.Loading{
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    color: rgb(192, 34, 34);
+    font-size: 50px;
+    text-shadow: 0 0 2px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(4px);
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.2);
+    align-items: center;
+}
+img{
+    max-width: 70vw;
+    max-height: 90vh;
+}
