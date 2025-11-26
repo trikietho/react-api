@@ -4,7 +4,7 @@ return (
             <div className="personal-info">
             <div className="picture">
             <div className="backround">
-                <img src="/public/img/brg.jpg" alt="background" />
+                <img src="/public/img/backround.jpeg" alt="background" />
                 </div>
             <div className="avatar">
                 <img src="/public/img/undefined.jpeg" alt="avatar" />

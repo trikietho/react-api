@@ -4,6 +4,9 @@
     box-sizing: border-box;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+body{
+    display: block;
+}
 
 nav{
     position: fixed;
@@ -88,5 +91,14 @@ nav{
             text-decoration: none;
             border-bottom: 1px dotted rgb(191, 191, 191);
         }
+    }
+}
+
+.notf{
+    text-align: center;
+    margin-top: 50px;
+    h1{
+        font-size: 24px;
+        color: rgba(89, 47, 47, 0.263);
     }
 }
